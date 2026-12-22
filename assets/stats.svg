@@ -10,7 +10,7 @@ text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Ar
 </g>
 <rect x="0.5" y="0.5" width="201.5" height="91" rx="8" fill="none" stroke="#252b33"/>
 <text class="mono" x="15.0" y="25" fill="#8b949e" font-size="10" letter-spacing="1.1">COMMITS</text>
-<text x="15.0" y="58" fill="#f0e9e0" font-size="26" font-weight="700">190</text>
+<text x="15.0" y="58" fill="#f0e9e0" font-size="26" font-weight="700">201</text>
 <text x="15.0" y="77" fill="#6ca481" font-size="11">authored · live</text>
 <clipPath id="tile-clip-1"><rect x="212.5" y="0" width="202.5" height="92" rx="8"/></clipPath>
 <g clip-path="url(#tile-clip-1)">
@@ -19,7 +19,7 @@ text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Ar
 </g>
 <rect x="213.0" y="0.5" width="201.5" height="91" rx="8" fill="none" stroke="#252b33"/>
 <text class="mono" x="227.5" y="25" fill="#8b949e" font-size="10" letter-spacing="1.1">30D COMMITS</text>
-<text x="227.5" y="58" fill="#f0e9e0" font-size="26" font-weight="700">130</text>
+<text x="227.5" y="58" fill="#f0e9e0" font-size="26" font-weight="700">121</text>
 <text x="227.5" y="77" fill="#6ca481" font-size="11">last 30 days</text>
 <clipPath id="tile-clip-2"><rect x="425.0" y="0" width="202.5" height="92" rx="8"/></clipPath>
 <g clip-path="url(#tile-clip-2)">
@@ -28,8 +28,8 @@ text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Ar
 </g>
 <rect x="425.5" y="0.5" width="201.5" height="91" rx="8" fill="none" stroke="#252b33"/>
 <text class="mono" x="440.0" y="25" fill="#8b949e" font-size="10" letter-spacing="1.1">ACTIVE REPOS</text>
-<text x="440.0" y="58" fill="#f0e9e0" font-size="26" font-weight="700">8</text>
-<text x="440.0" y="77" fill="#6ca481" font-size="11">of 8 public</text>
+<text x="440.0" y="58" fill="#f0e9e0" font-size="26" font-weight="700">9</text>
+<text x="440.0" y="77" fill="#6ca481" font-size="11">of 9 public</text>
 <clipPath id="tile-clip-3"><rect x="637.5" y="0" width="202.5" height="92" rx="8"/></clipPath>
 <g clip-path="url(#tile-clip-3)">
   <rect x="637.5" y="0" width="202.5" height="92" fill="#10141a"/>
