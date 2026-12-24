@@ -1,1 +1,22 @@
-{"ucp":{"version":"2026-08-25","services":{},"payment_handlers":{}}}
+{
+  "ucp": {
+    "version": "2026-08-25",
+    "capabilities": {
+      "dev.ucp.shopping.cart": [
+        {
+          "version": "2026-08-25"
+        }
+      ],
+      "dev.ucp.shopping.checkout": [
+        {
+          "version": "2026-08-25"
+        }
+      ],
+      "dev.ucp.shopping.order": [
+        {
+          "version": "2026-08-25"
+        }
+      ]
+    }
+  }
+}
